@@ -1,3 +1,6 @@
-fn main() {
-    println!("Hello, world!");
+mod gui;
+
+fn main() -> iced::Result {
+    gui::gui()
 }
+
