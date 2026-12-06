@@ -1,6 +1,4 @@
-mod gui;
-
+// Punto de entrada del ejecutable: inicia Blaze Studio
 fn main() -> iced::Result {
-    gui::gui()
+    blaze::app::ejecutar()
 }
-
